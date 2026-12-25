@@ -1,0 +1,170 @@
+/* ============================================================
+   Page One — night sections
+   Loaded after style.css on the section pages only.
+   The reading pages (library/*, ideas/*, research/*) stay light.
+   ============================================================ */
+:root{
+  --night:#08150F; --night-2:#0B1A14; --night-3:#06110C;
+  --cream:#F3ECDC; --cream-dim:rgba(243,236,220,.72); --cream-faint:rgba(243,236,220,.5);
+  --gold:#C8A96E; --gold-bright:#E8B33A;
+  --nline:rgba(200,169,110,.22); --nline-soft:rgba(200,169,110,.13);
+}
+body.night{
+  background:var(--night); color:var(--cream);
+  background-image:radial-gradient(90% 55% at 50% -8%,rgba(232,179,58,.07),rgba(232,179,58,0) 62%);
+  background-repeat:no-repeat;
+}
+body.night h1,body.night h2,body.night h3,body.night h4{color:var(--cream)}
+body.night ::selection{background:rgba(232,179,58,.28);color:#fff}
+
+/* ---------- announce + header ---------- */
+body.night .announce{background:transparent;border-bottom:1px solid var(--nline-soft)}
+body.night .announce p,body.night .announce a{color:rgba(243,236,220,.55)}
+body.night .announce a:hover{color:var(--gold)}
+body.night .site-header{background:rgba(8,21,15,.84);border-bottom:1px solid var(--nline-soft)}
+body.night .site-header.is-stuck{background:rgba(6,17,12,.96);box-shadow:0 18px 40px -30px #000}
+body.night .brand__name{color:var(--cream)}
+body.night .brand__tag{color:rgba(200,169,110,.82)}
+body.night .brand__mark{stroke:var(--gold)}
+body.night .nav a{color:rgba(243,236,220,.78);font-size:12px;letter-spacing:.02em}
+body.night .nav a:hover{color:var(--gold-bright)}
+body.night .nav a[aria-current="page"]{color:var(--gold);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:7px;text-decoration-color:rgba(200,169,110,.55)}
+body.night .search input{background:rgba(255,255,255,.05);border-color:var(--nline);color:var(--cream)}
+body.night .search input::placeholder{color:rgba(243,236,220,.42)}
+body.night .search svg{color:rgba(243,236,220,.6)}
+body.night .nav-toggle{border-color:var(--nline)}
+body.night .nav-toggle span,body.night .nav-toggle span::before,body.night .nav-toggle span::after{background:var(--cream)}
+body.night .nav--open{background:var(--night-2);border-bottom-color:var(--nline)}
+body.night .nav--open a{color:var(--cream)!important;border-bottom-color:var(--nline-soft)}
+body.night .nav--open .search input{background:rgba(255,255,255,.06);border-color:var(--nline);color:var(--cream)}
+body.night .btn--dark{background:var(--gold);color:#0A1710;font-weight:600}
+body.night .btn--dark:hover{background:var(--gold-bright)}
+body.night .btn--ghost{color:var(--cream);border-color:rgba(243,236,220,.32)}
+body.night .btn--ghost:hover{border-color:var(--gold);color:var(--gold-bright)}
+
+/* ---------- page heads ---------- */
+body.night .crumbs{color:var(--cream-faint)}
+body.night .crumbs a{color:var(--cream-faint)}
+body.night .crumbs a:hover{color:var(--cream)}
+body.night .crumbs [aria-current]{color:var(--cream)}
+body.night .crumbs span{color:var(--gold)}
+body.night .eyebrow,body.night .eyebrow .num{color:var(--gold)}
+body.night .eyebrow .num::after{background:rgba(200,169,110,.6)}
+body.night .lede{color:var(--cream-dim)}
+body.night .section--paper{background:transparent;border-top:1px solid var(--nline-soft);border-bottom:1px solid var(--nline-soft)}
+body.night .page-hero{background:transparent;border-bottom:1px solid var(--nline-soft)}
+body.night .link-arrow{color:var(--cream)}
+body.night .link-arrow:hover{color:var(--gold-bright)}
+
+/* ---------- library index ---------- */
+body.night .libbar{border-bottom-color:var(--nline)}
+body.night .chip{color:var(--cream-dim);border-color:var(--nline)}
+body.night .chip:hover{color:var(--cream);border-color:rgba(200,169,110,.55)}
+body.night .chip.is-on{background:rgba(200,169,110,.18);border-color:rgba(200,169,110,.65);color:var(--cream)}
+body.night .libtools input{background:rgba(255,255,255,.05);border-color:var(--nline);color:var(--cream)}
+body.night .libtools input::placeholder{color:rgba(243,236,220,.42)}
+body.night .libempty{color:var(--cream-faint)}
+body.night .bcard__genre{color:var(--gold)}
+body.night .bcard__title{color:var(--cream)}
+body.night .bcard__by,body.night .bcard__read{color:var(--cream-faint)}
+body.night .bcard:hover .bcard__title{color:var(--gold-bright)}
+body.night .bcard .cover{border:1px solid rgba(200,169,110,.18);box-shadow:0 26px 44px -30px #000,0 1px 0 rgba(255,255,255,.04) inset}
+body.night .bcard:hover .cover{box-shadow:0 34px 54px -30px #000,0 1px 0 rgba(255,255,255,.06) inset}
+
+/* ---------- essay + case-file cards ---------- */
+body.night .ecard{border-top-color:var(--nline)}
+body.night .ecard:hover{border-top-color:var(--gold)}
+body.night .ecard h3{color:var(--cream)}
+body.night .ecard p{color:var(--cream-dim)}
+body.night .ecard__meta{color:var(--cream-faint)}
+body.night .ecard:hover h3{color:var(--gold-bright)}
+body.night .ecard .eyebrow{color:var(--gold)}
+
+/* ---------- prose (about) ---------- */
+body.night .prose p,body.night .prose ul,body.night .prose li{color:rgba(243,236,220,.82)}
+body.night .prose strong{color:var(--cream)}
+body.night .prose a{color:var(--gold-bright)}
+body.night .prose h2{color:var(--cream)}
+body.night .prose .muted{color:var(--cream-faint)}
+body.night .prose{border-top:1px solid var(--nline-soft)}
+
+/* ---------- shop ---------- */
+body.night .pcard{background:rgba(255,255,255,.025);border:1px solid var(--nline-soft);border-radius:var(--r-md);overflow:hidden}
+body.night .pcard:hover{border-color:rgba(200,169,110,.4)}
+body.night .pcard__title{color:var(--cream)}
+body.night .pcard__meta{color:var(--cream-faint)}
+body.night .pcard__price{color:var(--gold-bright)}
+body.night .pcard__tag{background:rgba(8,21,15,.7);color:var(--gold);border:1px solid rgba(200,169,110,.4)}
+body.night .pcard__cta{color:var(--cream)}
+body.night .pcard__media{background:#0A1712}
+body.night .shop-note{color:var(--cream-faint);font-size:12.5px;line-height:1.7}
+
+/* ---------- footer ---------- */
+body.night .site-footer{background:var(--night-3);color:#A9B6AB;border-top:1px solid var(--nline-soft)}
+body.night .footer-wordmark{color:var(--cream)}
+body.night .footer-wordmark span{color:var(--gold)}
+body.night .footer-slogan,body.night .footer-col h4,body.night .footer-bottom p,body.night .footer-bottom a{color:rgba(243,236,220,.42)}
+body.night .footer-col a{color:rgba(243,236,220,.72)}
+body.night .footer-col a:hover,body.night .footer-bottom a:hover{color:var(--gold)}
+body.night .footer-top{border-bottom-color:rgba(200,169,110,.14)}
+body.night .footer-bottom{border-top-color:rgba(200,169,110,.14)}
+body.night .shopbar{background:rgba(8,21,15,.95);border-top:1px solid var(--nline)}
+body.night .shopbar p{color:rgba(243,236,220,.6)}
+body.night :focus-visible{outline-color:var(--gold)}
+
+/* ============================================================
+   quote band — the small print sits in a soft radial darkening,
+   never in a box
+   ============================================================ */
+.qband{position:relative;isolation:isolate;overflow:hidden;background:var(--night-2);
+  border-top:1px solid var(--nline-soft);border-bottom:1px solid var(--nline-soft);
+  padding:clamp(52px,6.4vw,92px) clamp(18px,4vw,58px) clamp(50px,6vw,84px)}
+.qband__bg{position:absolute;inset:0;z-index:-2;display:block}
+.qband__bg img{width:100%;height:100%;object-fit:cover;object-position:52% 46%;opacity:.9}
+.qband__scrim{position:absolute;inset:0;z-index:-1;pointer-events:none;
+  background:
+    radial-gradient(58% 74% at 34% 62%,rgba(4,11,8,.82),rgba(4,11,8,.62) 52%,rgba(4,11,8,.28) 78%,rgba(4,11,8,0) 96%),
+    linear-gradient(180deg,rgba(4,11,8,.86) 0%,rgba(4,11,8,.34) 22%,rgba(4,11,8,.28) 62%,rgba(4,11,8,.88) 100%)}
+.qband__in{position:relative;max-width:1080px;margin:0 auto}
+.qband__label{font-size:9.5px;letter-spacing:.34em;text-transform:uppercase;color:var(--gold);margin:0 0 clamp(18px,2.4vw,26px)}
+.qband__quote{margin:0;max-width:20ch;font-family:var(--serif);font-style:italic;font-weight:300;
+  font-size:clamp(22px,3vw,42px);line-height:1.3;letter-spacing:-.015em;color:#FBF6EA;
+  text-shadow:0 2px 30px rgba(4,11,8,.85)}
+.qband__quote::before{content:"\201C"}
+.qband__quote::after{content:"\201D"}
+.qband__by{margin:clamp(20px,2.6vw,30px) 0 0;font-size:11px;letter-spacing:.22em;text-transform:uppercase;
+  color:rgba(243,236,220,.86);text-shadow:0 1px 14px rgba(4,11,8,.9)}
+.qband__cta{margin-top:clamp(24px,3vw,34px)}
+
+/* ---------- the gold thread ---------- */
+.thread{position:fixed;left:26px;top:0;bottom:0;width:1px;z-index:40;pointer-events:none;display:none}
+.thread__rail{position:absolute;inset:0;background:linear-gradient(180deg,rgba(200,169,110,0),rgba(200,169,110,.26) 12%,rgba(200,169,110,.26) 88%,rgba(200,169,110,0))}
+.thread__fill{position:absolute;left:0;top:0;width:1px;height:100%;transform-origin:50% 0;
+  background:linear-gradient(180deg,rgba(232,179,58,.1),rgba(232,179,58,.95));transform:scaleY(0)}
+.thread__tip{position:absolute;left:50%;top:0;transform:translate(-50%,-50%);font-size:8px;color:var(--gold-bright);
+  text-shadow:0 0 12px rgba(232,179,58,.8)}
+@media(min-width:1100px){.thread{display:block}}
+
+/* ---------- dust ---------- */
+.dust{position:fixed;inset:0;z-index:1;pointer-events:none;overflow:hidden}
+.dust span{position:absolute;border-radius:50%;background:rgba(232,179,58,.55);filter:blur(.3px);
+  animation:drift linear infinite}
+@keyframes drift{
+  0%{transform:translate3d(0,10vh,0);opacity:0}
+  12%{opacity:.65}
+  85%{opacity:.4}
+  100%{transform:translate3d(14px,-88vh,0);opacity:0}
+}
+@media(prefers-reduced-motion:reduce){.dust{display:none}.thread__fill{transition:none}}
+
+/* ---------- shop page ---------- */
+.shop-notes{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(16px,2.4vw,32px);
+  margin:clamp(40px,5vw,64px) 0 clamp(24px,3vw,32px);padding-top:clamp(24px,3vw,32px);
+  border-top:1px solid var(--nline-soft)}
+.shop-notes p.eyebrow{margin:0 0 10px}
+.shop-notes p:not(.eyebrow){margin:0;font-size:13.5px;line-height:1.7;color:var(--cream-dim)}
+.shop-note{max-width:70ch;margin:clamp(24px,3vw,36px) 0 0;padding-top:18px;border-top:1px solid var(--nline-soft)}
+@media(max-width:820px){.shop-notes{grid-template-columns:1fr;gap:20px}}
+
+/* the drop cap keeps its gold, lifted for the dark ground */
+body.night .prose > p:first-of-type::first-letter{color:var(--gold)}
