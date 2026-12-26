@@ -864,3 +864,16 @@ body.night .shopbar--docked p{color:rgba(243,236,220,.62)}
   .shopbar--docked{display:flex}
   body.shopbar-docked{padding-bottom:0}
 }
+
+/* wide card: the free book takes the whole row on wide screens instead of
+   leaving three empty slots under the four printables */
+.pcard__desc{display:none}
+@media (min-width:900px){
+  .pcard--wide{grid-column:1/-1;flex-direction:row;align-items:stretch;gap:clamp(18px,2.4vw,36px);padding:14px}
+  .pcard--wide .pcard__media{flex:0 0 clamp(190px,22%,250px)}
+  .pcard--wide .pcard__body{display:flex;flex-direction:column;justify-content:center;gap:10px;padding:clamp(6px,1vw,12px) clamp(10px,1.8vw,28px) clamp(6px,1vw,12px) 0}
+  .pcard--wide .pcard__title{font-size:clamp(24px,2.1vw,32px);min-height:0;-webkit-line-clamp:3}
+  .pcard--wide .pcard__meta{min-height:0;font-size:15px}
+  .pcard--wide .pcard__desc{display:block;margin:0;max-width:60ch;font-size:15px;line-height:1.6;color:var(--muted)}
+  .pcard--wide .pcard__foot{align-self:stretch;justify-content:flex-start;gap:var(--s-4);padding-top:6px}
+}
