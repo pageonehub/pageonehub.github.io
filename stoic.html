@@ -12,13 +12,13 @@
 <meta property="og:title" content="Stoic Sentences: a free book of eight quotes — Page One">
 <meta property="og:description" content="A free eleven-page book: eight Stoic sentences from Seneca, Epictetus and Marcus Aurelius, each with a plain explanation, a practice for today and a line to remember. Download the PDF, no email needed.">
 <meta property="og:url" content="https://pageonehub.github.io/stoic">
-<meta property="og:image" content="https://pageonehub.github.io/assets/img/og.jpg">
+<meta property="og:image" content="https://pageonehub.github.io/assets/img/stoic-cover.webp">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Stoic Sentences: a free book of eight quotes — Page One">
 <meta name="twitter:description" content="A free eleven-page book: eight Stoic sentences from Seneca, Epictetus and Marcus Aurelius, each with a plain explanation, a practice for today and a line to remember. Download the PDF, no email needed.">
-<meta name="twitter:image" content="https://pageonehub.github.io/assets/img/og.jpg">
+<meta name="twitter:image" content="https://pageonehub.github.io/assets/img/stoic-cover.webp">
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="assets/img/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
@@ -30,7 +30,39 @@
 </head>
 
 <style>
-/* ---- free book download page (night palette, same treatment as /fear) ---- */
+/* ---- free book page: the object, the download, then what is inside ---- */
+.bookhero{display:grid;gap:var(--s-4);grid-template-areas:"head" "cta" "stage";margin-top:var(--s-4)}
+.bookhero__head{grid-area:head}
+.bookhero__head .eyebrow{margin:0 0 10px}
+.bookhero__head h1{margin:0 0 var(--s-3)}
+.bookhero__head .lede{margin:0;max-width:54ch}
+.bookhero__cta{grid-area:cta}
+.bookstage{grid-area:stage;display:flex;justify-content:center;align-items:center;padding:var(--s-2) 0 var(--s-3)}
+.bookobj{position:relative;width:clamp(190px,58vw,250px);flex:0 0 auto;z-index:1}
+.bookobj img{display:block;width:100%;height:auto;border-radius:2px;
+  box-shadow:0 28px 54px rgba(0,0,0,.62),0 8px 16px rgba(0,0,0,.45)}
+.bookobj::before{content:"";position:absolute;inset:0 auto 0 0;width:5px;border-radius:2px 0 0 2px;
+  background:linear-gradient(90deg,rgba(0,0,0,.52),rgba(0,0,0,.1) 70%,rgba(255,255,255,.05))}
+.bookobj::after{content:"";position:absolute;right:-3px;top:2px;bottom:2px;width:3px;border-radius:0 2px 2px 0;
+  background:linear-gradient(90deg,rgba(255,255,255,.18),rgba(255,255,255,.02))}
+.bookfan{display:none}
+@media (min-width:900px){
+  .bookhero{grid-template-columns:1.02fr .98fr;grid-template-areas:"head stage" "cta stage";
+    grid-template-rows:1fr 1fr;column-gap:var(--s-7);row-gap:var(--s-4);margin-top:var(--s-6)}
+  .bookhero__head{align-self:end;padding-bottom:6px}
+  .bookhero__cta{align-self:start}
+  .bookstage{position:relative;justify-content:flex-end;padding:0 clamp(44px,6vw,80px) 0 0}
+  .bookobj{width:min(100%,330px)}
+  .bookfan{display:block;position:absolute;left:62%;top:8%;width:40%;z-index:0}
+  .bookfan img{position:absolute;top:0;left:0;width:100%;height:auto;border-radius:2px;
+    box-shadow:0 18px 30px rgba(0,0,0,.55)}
+  .bookfan img:nth-child(1){transform:rotate(3deg) translate(2px,8px)}
+  .bookfan img:nth-child(2){transform:rotate(5deg) translate(8px,20px)}
+}
+.bookdl{margin:0}
+.bookbtn{width:100%;height:56px;font-size:13px;letter-spacing:.14em}
+@media (min-width:640px){.bookbtn{width:auto;padding:0 32px}}
+.bookmeta{margin-top:12px;font-size:13px;color:rgba(243,236,220,.55)}
 .bookgrid{display:grid;gap:var(--s-5);margin-top:var(--s-6)}
 @media (min-width:900px){.bookgrid{grid-template-columns:1.35fr .65fr;align-items:start;gap:var(--s-6)}}
 .bookcard{border:1px solid rgba(200,169,110,.28);border-radius:14px;padding:clamp(22px,4vw,38px);background:rgba(255,255,255,.035)}
@@ -38,10 +70,6 @@
 .booklist li{position:relative;padding-left:22px;font-size:16px;line-height:1.65;color:rgba(243,236,220,.82)}
 .booklist li::before{content:"";position:absolute;left:0;top:.72em;width:10px;height:1px;background:var(--gold)}
 .booklist strong{font-weight:600;color:#F3ECDC}
-.bookdl{margin-top:var(--s-5)}
-.bookbtn{width:100%;height:56px;font-size:13px;letter-spacing:.14em}
-@media (min-width:640px){.bookbtn{width:auto;padding:0 32px}}
-.bookmeta{margin-top:14px;font-size:13px;color:rgba(243,236,220,.55)}
 .bookquote{border-left:2px solid var(--gold);padding:2px 0 2px 20px;margin:0}
 .bookquote p{font-family:"Fraunces",Georgia,serif;font-size:clamp(19px,2.4vw,24px);line-height:1.5;color:#F3ECDC;font-style:italic}
 .bookstore{margin-top:var(--s-6);max-width:62ch;font-size:15px;line-height:1.7;color:rgba(243,236,220,.72)}
@@ -99,11 +127,26 @@
 
 <section class="section">
   <div class="container">
-    <div class="section-head section-head--page">
-      <div>
+    <div class="bookhero">
+      <div class="bookhero__head">
         <p class="eyebrow">Page One &middot; Free book &middot; Eleven pages</p>
         <h1>Stoic Sentences</h1>
         <p class="lede">Eight quotes for a calmer mind. One sentence from Seneca, Epictetus or Marcus Aurelius on each page, what it means in plain words, one practice to do today, and a line to carry with you.</p>
+      </div>
+
+      <div class="bookstage">
+        <div class="bookfan" aria-hidden="true">
+          <img src="assets/img/stoic-inside-1.webp" alt="" width="520" height="736" loading="lazy">
+          <img src="assets/img/stoic-inside-2.webp" alt="" width="520" height="736" loading="lazy">
+        </div>
+        <div class="bookobj">
+          <img src="assets/img/stoic-cover.webp" alt="Cover of Stoic Sentences: eight quotes for a calmer mind, by Page One" width="900" height="1273">
+        </div>
+      </div>
+
+      <div class="bookhero__cta">
+        <p class="bookdl"><a class="btn btn--dark bookbtn" href="/assets/files/pageone-stoic-sentences.pdf" download="Page-One-Stoic-Sentences.pdf" type="application/pdf">Download the book &middot; PDF</a></p>
+        <p class="bookmeta">Free. No email, no sign-up. A4, eleven pages, prints in black and white.</p>
       </div>
     </div>
 
@@ -116,10 +159,6 @@
           <li><strong>One line to remember</strong> at the foot of every page, short enough to carry through the day.</li>
           <li><strong>Eleven pages, A4.</strong> Made to print at home or read on your phone, one page each morning.</li>
         </ul>
-        <p class="bookdl">
-          <a class="btn btn--dark bookbtn" href="/assets/files/pageone-stoic-sentences.pdf" download="Page-One-Stoic-Sentences.pdf" type="application/pdf">Download the book &middot; PDF</a>
-        </p>
-        <p class="bookmeta">Free. No email, no sign-up. A4, eleven pages, prints in black and white.</p>
       </div>
 
       <aside class="bookquote">
