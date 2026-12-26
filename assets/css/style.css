@@ -643,7 +643,7 @@ picture{display:block}
   background:linear-gradient(120deg,#EFE2C9 0%,#E7D5B5 100%);
   border:1px solid rgba(30,27,24,.06);
 }
-.readwith h2,.readwith h3{font-size:var(--fs-lg);letter-spacing:-.02em;margin:6px 0 6px}
+.readwith h2,.readwith h3{font-size:var(--fs-lg);letter-spacing:-.02em;margin:6px 0 6px;color:#1E1B18}
 .readwith p{font-size:14px;color:#4A433A;max-width:44ch}
 .readwith .btn{height:46px;font-size:12px;padding:0 20px}
 .sources{margin-top:var(--s-7);padding-top:var(--s-5);border-top:1px solid var(--line-soft)}

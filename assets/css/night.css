@@ -168,3 +168,6 @@ body.night :focus-visible{outline-color:var(--gold)}
 
 /* the drop cap keeps its gold, lifted for the dark ground */
 body.night .prose > p:first-of-type::first-letter{color:var(--gold)}
+
+/* the sand callout keeps ink headings on night pages */
+body.night .readwith h2,body.night .readwith h3{color:#1E1B18}

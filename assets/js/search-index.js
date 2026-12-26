@@ -411,5 +411,12 @@ window.PO_INDEX = [
 "k": "About",
 "d": "Who makes Page One and how the shop works.",
 "w": "about story contact"
-}
+},
+{
+"t": "Stoic Sentences",
+"u": "stoic.html",
+"k": "Free book",
+"d": "A free eleven-page book: eight Stoic sentences from Seneca, Epictetus and Marcus Aurelius, each with a plain explanation, a practice for today and a line to remember.",
+"w": "stoic sentences seneca epictetus marcus aurelius quotes free book calm pdf"
+},
 ];
