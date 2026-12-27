@@ -15,8 +15,8 @@ jobs:
           import re
 
           footer_re = re.compile(rb"(<footer\b[^>]*>)(.*?)(</footer>)", re.I | re.S)
-          li_re = re.compile(rb"<li\b[^>]*>.*?</li>", re.I | re.S)
-          anchor_re = re.compile(rb"<a\b[^>]*>.*?</a>", re.I | re.S)
+          li_re = re.compile(rb"^[ \t]*<li\b[^>]*>.*?</li>[ \t]*(?:\r?\n|$)", re.I | re.M | re.S)
+          anchor_re = re.compile(rb"^[ \t]*<a\b[^>]*>.*?</a>[ \t]*(?:\r?\n|$)", re.I | re.M | re.S)
           aria_re = re.compile(rb"""aria-label\s*=\s*(?:"[^"]*instagram[^"]*"|'[^']*instagram[^']*')""", re.I)
           handle = b"@ethosmind.archive"
           removed = {"items": 0, "icons": 0}
