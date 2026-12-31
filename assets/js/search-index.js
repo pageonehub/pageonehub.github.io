@@ -1,5 +1,12 @@
 window.PO_INDEX = [
 {
+"t": "Beloved",
+"u": "library/beloved.html",
+"k": "Library",
+"d": "A summary and analysis of Morrison's Beloved: the plot, the central idea, three themes, who the book is for, and why it still lands.",
+"w": "beloved toni morrison summary analysis slavery sethe denver paul d sweet home bluestone road pulitzer 1987 rememory"
+},
+{
 "t": "1984",
 "u": "library/1984.html",
 "k": "Library",
