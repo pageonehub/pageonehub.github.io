@@ -8,6 +8,7 @@
   <url><loc>https://pageonehub.github.io/privacy</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://pageonehub.github.io/terms</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://pageonehub.github.io/search</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://pageonehub.github.io/library/beloved</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://pageonehub.github.io/library/1984</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://pageonehub.github.io/library/fahrenheit-451</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://pageonehub.github.io/library/metamorphosis</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
