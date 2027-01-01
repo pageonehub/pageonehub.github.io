@@ -1,5 +1,12 @@
 window.PO_INDEX = [
 {
+"t": "Heart of Darkness",
+"u": "library/heart-of-darkness.html",
+"k": "Library",
+"d": "A summary and analysis of Conrad's Heart of Darkness: the plot, the central idea, three themes, who the book is for, and why it still matters.",
+"w": "heart of darkness joseph conrad summary analysis congo kurtz marlow ivory colonial empire obsession 1899 novella africa river the horror blackwood's"
+},
+{
 "t": "Beloved",
 "u": "library/beloved.html",
 "k": "Library",
